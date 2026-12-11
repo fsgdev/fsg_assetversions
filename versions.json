@@ -171,5 +171,8 @@
       "changes": "Fixed issue with test drive not giving keys"
     },
     { "version": "1.0.8", "changes": "Added server exports for VIP coins (see the Exports page in the docs). Fixed the removecoins debug command using the wrong player ID." }
+  ],
+  "fsg_itembrowser": [
+    { "version": "1.0.0", "changes": "Initial release." }
   ]
 }
