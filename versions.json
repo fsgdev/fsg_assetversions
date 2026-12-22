@@ -2,6 +2,9 @@
   "fsgxHeidi_gingerbread": [
     { "version": "1.0.0", "changes": "Initial release." }
   ],
+  "fsgxKael_sweeperjob": [
+    { "version": "1.0.0", "changes": "Initial release." }
+  ],
   "fsg_pressurewasher": [
     {
       "version": "1.0.0",
